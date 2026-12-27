@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.svg" alt="Retriobox logo" width="200"></p>
+
 # retriobox-wiiu
 
 A small Wii U homebrew app that lets another computer control the console over
